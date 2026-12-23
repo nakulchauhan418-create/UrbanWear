@@ -1,0 +1,18 @@
+# Local user uploads
+users_area/user_images/*
+!users_area/user_images/.gitkeep
+
+# Local environment / config overrides
+.env
+*.local.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & archives
+*.log
+*.zip
